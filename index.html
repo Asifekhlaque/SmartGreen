@@ -1,0 +1,1227 @@
+<!-- Loading Screen -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Loading Screen - Smart Green Advisor</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        @keyframes spin-slow {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .animate-spin-custom {
+            animation: spin-slow 1.5s linear infinite;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div id="loadingSection" class="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden" class="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden">
+        <!-- Subtle Background Pattern/Gradient -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary/20 blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-primary/20 blur-[120px]">
+            </div>
+        </div>
+        <!-- Main Content Wrapper -->
+        <div class="relative z-10 flex flex-col items-center gap-8">
+            <!-- Logo Section -->
+            <div class="flex flex-col items-center gap-4">
+                <div class="flex items-center justify-center w-24 h-24 bg-primary/10 dark:bg-primary/20 rounded-xl">
+                    <span class="material-symbols-outlined text-primary text-6xl"
+                        style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;">
+                        eco
+                    </span>
+                </div>
+                <div class="text-center">
+                    <h1 class="text-slate-900 dark:text-slate-100 text-3xl font-extrabold tracking-tight">
+                        Smart <span class="text-primary">Green</span> Advisor
+                    </h1>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm font-medium tracking-widest uppercase mt-1">
+                        Cultivating Intelligence
+                    </p>
+                </div>
+            </div>
+            <!-- Loading Indicator Section -->
+            <div class="flex flex-col items-center gap-6 mt-4">
+                <!-- Circular Spinner -->
+                <div class="relative w-12 h-12">
+                    <div class="absolute inset-0 rounded-full border-4 border-primary/10"></div>
+                    <div
+                        class="absolute inset-0 rounded-full border-4 border-primary border-t-transparent animate-spin-custom">
+                    </div>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <p class="text-slate-600 dark:text-slate-300 text-base font-medium">
+                        Initializing your green space...
+                    </p>
+                    <div class="w-48 h-1 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-primary w-2/3 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section -->
+        <div class="absolute bottom-12 flex flex-col items-center gap-2">
+            <div class="flex items-center gap-2 text-slate-400 dark:text-slate-500">
+                <span class="material-symbols-outlined text-sm">auto_awesome</span>
+                <span class="text-xs font-semibold tracking-wider uppercase">Powered by AI Engine</span>
+            </div>
+            <span class="text-[10px] text-slate-400/60 dark:text-slate-500/60">v2.4.0 • Built for Sustainability</span>
+        </div>
+        <!-- Decorative Image Elements (Top & Bottom Corners) -->
+        <div class="absolute top-0 right-0 p-8 hidden lg:block">
+            <div class="w-32 h-32 opacity-20 bg-center bg-no-repeat bg-contain"
+                data-alt="Abstract minimalist leaf pattern outline"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDnpPia7wQrav7H1DfgXZl60VkKT_Q0JQgWQ6qtpwReTCyv1Q44DVbvjYtatBMGVYL_H66vFR6QZaNJEeWLVvkQ-rUrTioEz-ZowOvPhfKUrSO-UDi8AUOMN4y9eVn8i8L1gDIguE9gTYB5PoNxUT8xAY9SLoFyyLP-qzheN0cwFXj7HZwBiLMNgj7JykFVkIIOFlB3Vsb_ol-y-BYm-kh-jNVwomw0KrZjEBK8CcftpPh5997cxQ8k_cgcYhR8swelahtAzZOfBJe2');">
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 p-8 hidden lg:block">
+            <div class="w-32 h-32 opacity-20 bg-center bg-no-repeat bg-contain"
+                data-alt="Connected green nodes and dots pattern"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQOLS4XvitfQbVlyez0MwsiuiY_18yigFYDtxZ_eeXyrThYZyp2dQV4hN7jsKnYJQtXEOV3MecYigSVjEJNVndvYzUwNdtQwSwIJEPMb2uF2YXJypqhicF6dn7Knx8U7BFbxpYEpefZlh9LuYFqZcEEotklwBPv5HXoXy83bJ2wHq6mjUVMBsBd61nfgu3febzzSudJZvNSy_N8-RBXr0-EcduD2n3TIk4OZmHa79ugWnWlmIFZH4K8NUHy1H1ABnIFnnJiMquzhWb');">
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Dashboard -->
+
+    <div
+        class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen font-display">
+        <div
+            class="max-w-md mx-auto min-h-screen flex flex-col bg-white dark:bg-slate-950 shadow-xl relative overflow-hidden">
+            <!-- Top Bar -->
+            <header class="flex items-center justify-between px-6 pt-8 pb-4">
+                <div class="flex items-center gap-3">
+                    <div
+                        class="size-10 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border border-primary/20">
+                        <img alt="User profile" class="w-full h-full object-cover"
+                            data-alt="Close up portrait of a smiling man"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9AC701mwjcNYjhxfJNKIXlN027bqSe3W4Mto8D0mR1nwvOEU9vPr7IUEt9hPiuhM0u5-A544UukDu5CpwYtyNXdyMbexPYOfrwSnE48-kjLrDd5OZQSX-wkqntG7gj14iqCYM7GG7qG4OUODKAy8Xv5uc2UrIpp0R4s1r1jzneC-9Vw_GsVHyPeqjvzBFpsIR4NbnFKbATYhIOFcgwYjl9fII2mwhywIAvt-ev7yYdis4Kene4KNC0NpnqaHCUdaQ8qpQ3XQma9O0" />
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Welcome back,</p>
+                        <h1 class="text-lg font-bold leading-tight">Asif_Ajay_Vishal</h1>
+                    </div>
+                </div>
+                <button
+                    class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 relative">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span
+                        class="absolute top-2.5 right-2.5 size-2 bg-red-500 rounded-full border-2 border-white dark:border-slate-950"></span>
+                </button>
+            </header>
+            <main class="flex-1 px-6 pb-24 overflow-y-auto">
+                <!-- Location Card -->
+                <section class="mt-4">
+                    <div
+                        class="bg-primary/5 dark:bg-primary/10 rounded-xl p-5 border border-primary/10 relative overflow-hidden">
+                        <div class="relative z-10 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-primary text-white p-2 rounded-lg flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-sm">location_on</span>
+                                </div>
+                                <div>
+                                    <h2 class="text-sm font-bold text-slate-900 dark:text-slate-100 leading-none">
+                                        Bihar, India</h2>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">GPS Detected Area</p>
+                                </div>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">Change</button>
+                        </div>
+                        <!-- Decorative Map Background Pattern -->
+                        <div class="absolute inset-0 opacity-10 pointer-events-none" data-location="San Francisco, CA"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBiraueklgQTblmCBGGGhdOjp60BtOH8ZTU1SzRemHRh4VHiQRiNEDoT5BtRV0qqblfo91gDW9DoFITKppvh-RndHdScSdjqE8ur8QMvINIsbJnKCO9syHMdbrG3bdZZHDNXORM2J6llRzZ8un5_Qo_C8m7wb8OqWCank_jFZGAEaWwFWEKFKlhQ4WLuvCI5QbAQacfiY_0Gl_qJ_-pmatQ0pmaxoJTwCLpdW6c93Pr9w28EtONi9juQf4g_YW_m2hcApMXkSmCO4Tu');">
+                        </div>
+                    </div>
+                </section>
+                <!-- Weather Summary -->
+                <section class="mt-8">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-base font-bold">Weather Summary</h3>
+                        <span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded">Live</span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3">
+                        <div
+                            class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+                            <span class="material-symbols-outlined text-orange-500 mb-2">device_thermostat</span>
+                            <p class="text-lg font-bold">24°C</p>
+                            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Temp</p>
+                        </div>
+                        <div
+                            class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+                            <span class="material-symbols-outlined text-blue-500 mb-2">rainy</span>
+                            <p class="text-lg font-bold">10%</p>
+                            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Rainfall</p>
+                        </div>
+                        <div
+                            class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+                            <span class="material-symbols-outlined text-cyan-500 mb-2">humidity_percentage</span>
+                            <p class="text-lg font-bold">65%</p>
+                            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Humidity</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- Quick Actions Grid -->
+                <section class="mt-8">
+                    <h3 class="text-base font-bold mb-4">Quick Actions</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Action 1 -->
+                        <button
+                            class="group flex flex-col items-center p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:border-primary/30 transition-all text-center">
+                            <div
+                                class="size-12 rounded-full bg-green-50 dark:bg-green-900/30 flex items-center justify-center text-primary mb-3 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-2xl">park</span>
+                            </div>
+                            <span class="text-sm font-semibold leading-tight">Tree<br />Recommendation</span>
+                        </button>
+                        <!-- Action 2 -->
+                        <button
+                            class="group flex flex-col items-center p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:border-primary/30 transition-all text-center">
+                            <div
+                                class="size-12 rounded-full bg-yellow-50 dark:bg-yellow-900/30 flex items-center justify-center text-yellow-600 mb-3 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-2xl">grass</span>
+                            </div>
+                            <span class="text-sm font-semibold leading-tight">Crop<br />Recommendation</span>
+                        </button>
+                        <!-- Action 3 -->
+                        <button
+                            class="group flex flex-col items-center p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:border-primary/30 transition-all text-center">
+                            <div
+                                class="size-12 rounded-full bg-red-50 dark:bg-red-900/30 flex items-center justify-center text-red-600 mb-3 group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-2xl">coronavirus</span>
+                            </div>
+                            <span class="text-sm font-semibold leading-tight">Disease<br />Detection</span>
+                        </button>
+                        <!-- Action 4 -->
+                        <button
+                            class="group flex flex-col items-center p-5 rounded-xl bg-primary text-white border border-primary shadow-lg shadow-primary/20 transition-all text-center relative overflow-hidden">
+                            <div
+                                class="size-12 rounded-full bg-white/20 flex items-center justify-center text-white mb-3 group-hover:scale-110 transition-transform relative z-10">
+                                <span class="material-symbols-outlined text-2xl">eco</span>
+                            </div>
+                            <span class="text-sm font-semibold leading-tight relative z-10">Carbon<br />Score</span>
+                            <div class="absolute -right-2 -bottom-2 opacity-20">
+                                <span class="material-symbols-outlined text-6xl">target</span>
+                            </div>
+                        </button>
+                    </div>
+                    <!-- Full Width Action -->
+                    <button
+                        class="mt-4 w-full group flex items-center p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:border-primary/30 transition-all">
+                        <div
+                            class="size-10 rounded-full bg-orange-50 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 mr-4">
+                            <span class="material-symbols-outlined text-xl">warning</span>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="text-sm font-bold">Environmental Alerts</span>
+                            <p class="text-xs text-slate-500">2 new updates in your area</p>
+                        </div>
+                        <span class="material-symbols-outlined text-slate-400">chevron_right</span>
+                    </button>
+                </section>
+            </main>
+            <!-- Bottom Navigation -->
+        </div>
+    </div>
+    <!-- Disease Detection -->
+
+    <div class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col"
+        id="disease-detection">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+            <div class="flex items-center p-4 justify-between max-w-md mx-auto w-full">
+                <button
+                    class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+                <h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Smart Green Advisor
+                </h1>
+            </div>
+        </header>
+        <main class="flex-1 max-w-md mx-auto w-full px-4 pt-6 pb-24 overflow-y-auto">
+            <!-- Title & Instruction -->
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-extrabold leading-tight mb-2">Identify Plant Disease</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">Upload or take a photo of the affected plant leaf
+                    to
+                    begin diagnosis.</p>
+            </div>
+            <!-- Upload Zone -->
+            <div class="mb-6">
+                <div
+                    class="relative group cursor-pointer flex flex-col items-center justify-center gap-4 rounded-xl border-2 border-dashed border-primary/30 bg-primary/5 hover:bg-primary/10 transition-all px-6 py-16">
+                    <div class="bg-primary/20 p-4 rounded-full text-primary group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined !text-4xl">cloud_upload</span>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-lg font-bold leading-tight tracking-tight">Upload Plant Image</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Tap here to select from gallery</p>
+                    </div>
+                    <button
+                        class="mt-2 px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-lg hover:shadow-lg transition-shadow">
+                        Select Photo
+                    </button>
+                    <input aria-label="Upload image" class="absolute inset-0 opacity-0 cursor-pointer" type="file" />
+                </div>
+            </div>
+            <!-- Camera Quick Action -->
+            <div class="flex items-center justify-center mb-10">
+                <div class="flex flex-col items-center gap-3">
+                    <button
+                        class="w-16 h-16 rounded-full bg-primary text-white shadow-xl shadow-primary/20 flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
+                        <span class="material-symbols-outlined !text-3xl">photo_camera</span>
+                    </button>
+                    <span class="text-xs font-bold text-primary uppercase tracking-widest">Open Camera</span>
+                </div>
+            </div>
+            <!-- Scanning Guidelines -->
+            <div class="bg-white dark:bg-background-dark/50 border border-primary/10 rounded-xl p-4 mb-8">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="material-symbols-outlined text-primary text-sm">tips_and_updates</span>
+                    <span class="text-sm font-bold">Tips for better results</span>
+                </div>
+                <ul class="text-xs text-slate-600 dark:text-slate-400 space-y-2">
+                    <li class="flex items-start gap-2">
+                        <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 shrink-0"></span>
+                        <span>Ensure the leaf is well-lit and in focus.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 shrink-0"></span>
+                        <span>Center the affected area in the frame.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 shrink-0"></span>
+                        <span>Capture a clear, high-resolution close-up.</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Sample Result Card (Visible for demonstration) -->
+            <div class="bg-white dark:bg-slate-900 rounded-xl border border-primary/20 shadow-xl overflow-hidden mb-6">
+                <div
+                    class="p-4 border-b border-slate-100 dark:border-slate-800 bg-primary/5 flex items-center justify-between">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Tomato Early Blight</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Alternaria solani</p>
+                    </div>
+                    <div class="bg-primary px-3 py-1 rounded-full">
+                        <span class="text-xs font-bold text-white">94% Match</span>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <div class="aspect-video w-full rounded-lg bg-slate-100 mb-4 overflow-hidden relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Close up of a diseased tomato leaf with brown spots"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt5wSWF2INqiVKJd4pC1vn6fGAtjMD-Nwiua1DpK1vfopr92pFTV3czQXOQV270vbE8Tps7EQkLtAtDAjmMPU9YcTJhW60sFhQR_Bn0oUxEZffeK-syNudsjWo5mX0U4tDtDS_LjLCwl_xKdZHXBHx1EQgqh72g02pG72LEbNL8fr-TKU_SpBniP4uoWf4P6L_5AeWmkRZV3tal2_ulk5DKwnb8QWpkzWwsxHlkYxNfDwJw5bk-0jd5Jnni_1EjR6W2Q2cNOcJQKgD" />
+                    </div>
+                    <h4 class="font-bold text-primary mb-3 flex items-center gap-2 text-sm">
+                        <span class="material-symbols-outlined text-sm">medical_services</span>
+                        Treatment Steps
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="flex gap-3">
+                            <div
+                                class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xs font-bold shrink-0">
+                                1</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">Remove and destroy all
+                                infected leaves to prevent the spread of spores.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <div
+                                class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xs font-bold shrink-0">
+                                2</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">Apply a copper-based
+                                fungicide or Daconil® every 7-10 days.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <div
+                                class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xs font-bold shrink-0">
+                                3</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">Ensure proper spacing
+                                between plants to improve airflow and reduce moisture.</p>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full mt-6 py-3 bg-primary/10 text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">
+                        Full Treatment Guide
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Bottom Navigation Bar -->
+        <nav
+            class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-6 pb-6 pt-3 flex justify-between items-center z-50">
+            <a class="flex flex-col items-center gap-1 text-primary" href="#alerts">
+                <span class="material-symbols-outlined">wb_sunny</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Weather</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="#recommendations">
+                <span class="material-symbols-outlined">potted_plant</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">My Plants</span>
+            </a>
+            <div class="relative -top-8">
+                <a href="#disease-detection">
+                    <button
+                        class="bg-primary text-white size-14 rounded-full shadow-lg shadow-primary/40 flex items-center justify-center border-4 border-background-light dark:border-background-dark">
+                        <span class="material-symbols-outlined !text-3xl">add</span>
+                    </button>
+                </a>
+            </div>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+                <span class="material-symbols-outlined">forum</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Forum</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Settings</span>
+            </a>
+        </nav>
+    </div>
+
+        <!-- Weather & Alerts -->
+
+    <div class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col"
+        id="alerts">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-4 flex items-center justify-between border-b border-primary/10">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary">location_on</span>
+                <div>
+                    <h1 class="text-sm font-bold text-primary uppercase tracking-wider">Your Garden</h1>
+                    <p class="text-lg font-extrabold flex items-center gap-1">
+                        Patna, Bihar
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+                    </p>
+                </div>
+            </div>
+            <button class="bg-primary/10 p-2 rounded-full text-primary hover:bg-primary/20 transition-colors">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+        </header>
+        <main class="flex-1 overflow-y-auto pb-24">
+            <!-- Alert Banner -->
+            <div class="p-4 @container">
+                <div
+                    class="bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-xl p-4 flex gap-4 items-start shadow-sm">
+                    <div class="bg-orange-500 text-white p-2 rounded-lg flex items-center justify-center">
+                        <span class="material-symbols-outlined">warning</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-bold text-orange-900 dark:text-orange-200">Heatwave Alert</h3>
+                        <p class="text-sm text-orange-800 dark:text-orange-300 mt-1">Extreme Heat expected between 2 PM
+                            - 5
+                            PM (34°C). Ensure extra irrigation for sensitive crops.</p>
+                        <button
+                            class="mt-3 text-sm font-bold text-orange-900 dark:text-orange-200 flex items-center gap-1 hover:underline">
+                            Detailed Advisory <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Current Conditions Hero -->
+            <section class="px-4 py-2">
+                <div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-primary/5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-slate-500 dark:text-slate-400 font-medium">Right Now</p>
+                            <h2 class="text-6xl font-extrabold mt-1 tracking-tight text-slate-900 dark:text-slate-100">
+                                28°
+                            </h2>
+                            <p class="text-lg font-medium text-slate-600 dark:text-slate-300 mt-1">Sunny • Feels like
+                                30°
+                            </p>
+                        </div>
+                        <div class="text-primary">
+                            <span class="material-symbols-outlined !text-7xl leading-none">sunny</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-primary/60 mb-1">humidity_mid</span>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Humidity</p>
+                            <p class="font-bold">65%</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-primary/60 mb-1">light_mode</span>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">UV Index</p>
+                            <p class="font-bold">High (8)</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-primary/60 mb-1">air</span>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Wind</p>
+                            <p class="font-bold">12 km/h</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 7-Day Forecast (Horizontal Scroll) -->
+            <section class="mt-6">
+                <div class="px-4 flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-bold">7-Day Forecast</h3>
+                    <button class="text-primary text-sm font-bold">Full Report</button>
+                </div>
+                <div class="flex overflow-x-auto gap-3 px-4 pb-4 hide-scrollbar">
+                    <!-- Days -->
+                    <div
+                        class="flex-shrink-0 bg-primary text-white rounded-xl p-4 w-24 text-center shadow-lg shadow-primary/20">
+                        <p class="text-xs font-bold opacity-80">Today</p>
+                        <span class="material-symbols-outlined my-2">sunny</span>
+                        <p class="text-lg font-extrabold">28°</p>
+                        <p class="text-xs font-medium opacity-70">18°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Tue</p>
+                        <span class="material-symbols-outlined my-2 text-primary">partly_cloudy_day</span>
+                        <p class="text-lg font-extrabold">26°</p>
+                        <p class="text-xs font-medium text-slate-400">17°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Wed</p>
+                        <span class="material-symbols-outlined my-2 text-primary">rainy</span>
+                        <p class="text-lg font-extrabold">22°</p>
+                        <p class="text-xs font-medium text-slate-400">14°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Thu</p>
+                        <span class="material-symbols-outlined my-2 text-primary">cloudy</span>
+                        <p class="text-lg font-extrabold">21°</p>
+                        <p class="text-xs font-medium text-slate-400">15°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Fri</p>
+                        <span class="material-symbols-outlined my-2 text-primary">sunny</span>
+                        <p class="text-lg font-extrabold">25°</p>
+                        <p class="text-xs font-medium text-slate-400">16°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Sat</p>
+                        <span class="material-symbols-outlined my-2 text-primary">sunny</span>
+                        <p class="text-lg font-extrabold">29°</p>
+                        <p class="text-xs font-medium text-slate-400">19°</p>
+                    </div>
+                    <div
+                        class="flex-shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 w-24 text-center shadow-sm">
+                        <p class="text-xs font-bold text-slate-500">Sun</p>
+                        <span class="material-symbols-outlined my-2 text-primary">sunny</span>
+                        <p class="text-lg font-extrabold">30°</p>
+                        <p class="text-xs font-medium text-slate-400">20°</p>
+                    </div>
+                </div>
+            </section>
+            <!-- Smart Reminders List -->
+            <section class="mt-4 px-4 pb-6">
+                <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                    Smart Reminders
+                    <span
+                        class="flex h-5 w-5 items-center justify-center rounded-full bg-primary/20 text-[10px] text-primary">2</span>
+                </h3>
+                <div class="space-y-3">
+                    <!-- Reminder Item 1 -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl p-4 border border-primary/10 flex items-center gap-4 group cursor-pointer hover:border-primary transition-colors">
+                        <div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined">water_drop</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-bold text-slate-900 dark:text-slate-100">Skip evening watering</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Moderate rain expected tomorrow. Soil
+                                moisture is optimal.</p>
+                        </div>
+                        <div class="material-symbols-outlined text-slate-300 group-hover:text-primary">check_circle
+                        </div>
+                    </div>
+                    <!-- Reminder Item 2 -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl p-4 border border-primary/10 flex items-center gap-4 group cursor-pointer hover:border-primary transition-colors">
+                        <div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined">umbrella</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-bold text-slate-900 dark:text-slate-100">Shade your seedbeds</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">High UV index at 1 PM. Protect young
+                                tomato sprouts.</p>
+                        </div>
+                        <div class="material-symbols-outlined text-slate-300 group-hover:text-primary">check_circle
+                        </div>
+                    </div>
+                    <!-- Reminder Item 3 (Completed state) -->
+                    <div
+                        class="bg-slate-50 dark:bg-slate-800/50 rounded-xl p-4 border border-transparent flex items-center gap-4 opacity-60">
+                        <div
+                            class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-500">
+                            <span class="material-symbols-outlined">pest_control</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-bold text-slate-900 dark:text-slate-100 line-through">Check for
+                                aphids
+                            </p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Humidity spike may increase pest
+                                activity.
+                            </p>
+                        </div>
+                        <div class="material-symbols-outlined text-primary">check_circle</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+
+    <!-- Recommendations -->
+
+    <div
+        class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col" id="recommendations">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+            <div class="flex items-center p-4 justify-between max-w-2xl mx-auto w-full">
+                <div class="flex items-center gap-3">
+                    <div class="p-2 bg-primary/10 rounded-lg">
+                        <span class="material-symbols-outlined text-primary">eco</span>
+                    </div>
+                    <div>
+                        <h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">
+                            Smart
+                            Green Advisor</h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Personalized Recommendations</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button
+                        class="flex size-10 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                        <span class="material-symbols-outlined text-[24px]">notifications</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="flex-1 max-w-2xl mx-auto w-full pb-24">
+            <!-- Soil & Location Status -->
+            <div class="px-4 pt-6 pb-2">
+                <div class="flex flex-wrap gap-2">
+                    <div
+                        class="flex items-center gap-2 px-3 py-1.5 bg-primary/10 border border-primary/20 rounded-full">
+                        <span class="material-symbols-outlined text-primary text-[18px]">landscape</span>
+                        <span class="text-primary text-xs font-semibold uppercase tracking-wider">Soil: Loamy
+                            Soil</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-3 py-1.5 bg-slate-100 dark:bg-slate-800 rounded-full">
+                        <span class="material-symbols-outlined text-slate-500 text-[18px]">location_on</span>
+                        <span
+                            class="text-slate-600 dark:text-slate-300 text-xs font-semibold uppercase tracking-wider">California,
+                            India</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Weather Summary Section -->
+            <section class="p-4">
+                <div
+                    class="relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-sm border border-slate-100 dark:border-slate-800 p-5">
+                    <div class="flex justify-between items-start relative z-10">
+                        <div>
+                            <h3 class="text-slate-500 dark:text-slate-400 text-sm font-medium mb-1">Weather Summary</h3>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-3xl font-bold text-slate-900 dark:text-white">28°C</span>
+                                <span class="text-slate-600 dark:text-slate-300 font-medium">Sunny</span>
+                            </div>
+                            <div class="mt-3 flex gap-4">
+                                <div class="flex items-center gap-1.5">
+                                    <span
+                                        class="material-symbols-outlined text-blue-500 text-[18px]">humidity_percentage</span>
+                                    <span class="text-sm text-slate-600 dark:text-slate-400">65% Humidity</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <span class="material-symbols-outlined text-cyan-500 text-[18px]">rainy</span>
+                                    <span class="text-sm text-slate-600 dark:text-slate-400">10% Rain</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <span
+                                class="material-symbols-outlined text-amber-400 text-[48px] drop-shadow-sm">sunny</span>
+                            <p class="text-[10px] uppercase font-bold text-slate-400 mt-1 tracking-widest">UV High</p>
+                        </div>
+                    </div>
+                    <!-- Background Pattern -->
+                    <div class="absolute -right-4 -bottom-4 opacity-5 pointer-events-none">
+                        <span class="material-symbols-outlined text-[120px]">cloud_sync</span>
+                    </div>
+                </div>
+            </section>
+            <!-- Recommendation List -->
+            <section class="px-4 py-2">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-slate-900 dark:text-white text-lg font-bold tracking-tight">Top Recommendations</h3>
+                    <button class="text-primary text-sm font-semibold">Filter</button>
+                </div>
+                <!-- Recommendation Cards -->
+                <div class="space-y-4">
+                    <!-- Card 1: Mango Tree -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div class="flex flex-col sm:flex-row">
+                            <div class="w-full sm:w-32 h-32 bg-slate-200 shrink-0">
+                                <img class="w-full h-full object-cover"
+                                    data-alt="Close up of a mango tree with green leaves"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpS0InqEdGKluT7IbQsQu_dN-XdhrBSAAME6I6sEz5PORcQlFhIWJLGIxcYh--p_jr3-nm1F9bRGk_2FPQyCK-E1ExbtVwBR5F7CR4aPxsj-NFE-Ou9DzschfrgacMLMvzzH2Tl-9X8Aeim9bf3_sEX0lkLpdL22vu7T-VgElLpZhWPpzZhRXnpgmIoRyo6mEAI484nP8PN9B2ZCVHuB_RJgrA6erRGF41tOW2Nkxc4m8qC_ELXXf7ZKNDra6WTA2Y3c8h4gj5fid2" />
+                            </div>
+                            <div class="p-4 flex-1">
+                                <div class="flex justify-between items-start mb-2">
+                                    <div>
+                                        <h4 class="text-slate-900 dark:text-white font-bold text-lg">Mango Tree</h4>
+                                        <span
+                                            class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 uppercase tracking-wide">High
+                                            Profitability</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-primary font-extrabold text-xl">95%</div>
+                                        <div class="text-[10px] text-slate-400 uppercase font-semibold">Suitability
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Suitability Bar -->
+                                <div
+                                    class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden mb-4">
+                                    <div class="bg-primary h-full rounded-full" style="width: 95%"></div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex gap-3">
+                                        <div class="flex flex-col">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Growth</span>
+                                            <span
+                                                class="text-xs text-slate-700 dark:text-slate-300 font-medium">Fast</span>
+                                        </div>
+                                        <div class="flex flex-col border-l border-slate-200 dark:border-slate-700 pl-3">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Yield</span>
+                                            <span
+                                                class="text-xs text-slate-700 dark:text-slate-300 font-medium">High</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-bold transition-colors">
+                                        View Guide
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2: Maize -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div class="flex flex-col sm:flex-row">
+                            <div class="w-full sm:w-32 h-32 bg-slate-200 shrink-0">
+                                <img class="w-full h-full object-cover" data-alt="Golden maize field under a clear sky"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkp51IGcehquaoJHk-c_ndNt_RHjST2Md93HH1bHNOR7TZjq4LyLer6Uuf7VUdIfN1WIxr2mybXsi-97eazQ1F2P79SmniG4sUlpoYyWPBnzqJYZo6vRpiYNtb5P2foDtkBYwPMXCmpx7VJaH_6Q8CxZgjM0I-njXcaemwGGpsqAQRj4ji743QZDCwQmVmC7jgHa4SttXKeNE5w_qKVo3YbY8VFN-rOTbhXo-R2i79iBYiDqwzhDTznr94-lxE4IxsIXn6vPJ11GpL" />
+                            </div>
+                            <div class="p-4 flex-1">
+                                <div class="flex justify-between items-start mb-2">
+                                    <div>
+                                        <h4 class="text-slate-900 dark:text-white font-bold text-lg">Maize Crop</h4>
+                                        <span
+                                            class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 uppercase tracking-wide">Medium
+                                            Profitability</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-primary/70 font-extrabold text-xl">82%</div>
+                                        <div class="text-[10px] text-slate-400 uppercase font-semibold">Suitability
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Suitability Bar -->
+                                <div
+                                    class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden mb-4">
+                                    <div class="bg-primary/70 h-full rounded-full" style="width: 82%"></div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex gap-3">
+                                        <div class="flex flex-col">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Growth</span>
+                                            <span class="text-xs text-slate-700 dark:text-slate-300 font-medium">90
+                                                Days</span>
+                                        </div>
+                                        <div class="flex flex-col border-l border-slate-200 dark:border-slate-700 pl-3">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Water</span>
+                                            <span
+                                                class="text-xs text-slate-700 dark:text-slate-300 font-medium">Moderate</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-bold transition-colors">
+                                        View Guide
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3: Avocado -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div class="flex flex-col sm:flex-row">
+                            <div class="w-full sm:w-32 h-32 bg-slate-200 shrink-0">
+                                <img class="w-full h-full object-cover"
+                                    data-alt="Avocado tree branch with small green fruits"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcXZI4wwaD514e4wdPksRZ0y9Un1LvP6pGWM_k0EVJUk8TN5SBJ3l3JPF6EuQD1HQ-IaUdI8N6xOWWPWXH2MEkq-jx-_QkOzPRvLy7nhxHoOKHS5eAWDYB9TkBb4Tvx7lBJO6Qrde5zsyH27Sfv5uFshoFJU7YHWSSKS69FP_odT4aZFz4NpNoYP61fvfBnJp9YCb4nhSNQtfpg3Qj9yca2W8eeMzdSY31Q1QxpbaxkLv2IOKJhXI_loUmL-zSqXQfRagvbcS7wkCq" />
+                            </div>
+                            <div class="p-4 flex-1">
+                                <div class="flex justify-between items-start mb-2">
+                                    <div>
+                                        <h4 class="text-slate-900 dark:text-white font-bold text-lg">Avocado Tree</h4>
+                                        <span
+                                            class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 uppercase tracking-wide">High
+                                            Profitability</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-primary font-extrabold text-xl">76%</div>
+                                        <div class="text-[10px] text-slate-400 uppercase font-semibold">Suitability
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Suitability Bar -->
+                                <div
+                                    class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden mb-4">
+                                    <div class="bg-primary/60 h-full rounded-full" style="width: 76%"></div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex gap-3">
+                                        <div class="flex flex-col">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Growth</span>
+                                            <span
+                                                class="text-xs text-slate-700 dark:text-slate-300 font-medium">Slow</span>
+                                        </div>
+                                        <div class="flex flex-col border-l border-slate-200 dark:border-slate-700 pl-3">
+                                            <span class="text-[10px] text-slate-400 uppercase font-bold">Yield</span>
+                                            <span
+                                                class="text-xs text-slate-700 dark:text-slate-300 font-medium">Med-High</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-bold transition-colors">
+                                        View Guide
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Bottom Navigation Bar -->
+
+    </div>
+
+    <!-- Carbon Impact -->
+
+    <div
+        class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between border-b border-primary/10">
+            <div class="flex items-center gap-3">
+                <div
+                    class="size-10 rounded-full bg-primary/20 flex items-center justify-center overflow-hidden border border-primary/20">
+                    <img alt="User Avatar" class="size-full object-cover" data-alt="User profile avatar illustration"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZFUI_TQ6cFeKfqkzdTrPtW9cLLNPxIdFEM64bKOgXxnr2AB25A55LunJrGGgPHPqHzVvLRFjtQd9046PzlzyI9mGFPuAw17SSrs95plFuUCVMNs-YszjxDGmHeTWQPUFnZh1o7WA4V-DmqSHTNzLFcpWSP_NIjNP5YF-RYJOq18AWbryKNy3nFQ7ugQzcODt48hRtiadW0-s3V5_Uk12jeDcg1Y0Yn04IsaoG6Kg0oI-hLs-iA5yVhuPjDyS4BjIjJCEdolLoTpCP" />
+                </div>
+                <div>
+                    <h1 class="text-sm font-medium text-slate-500 dark:text-slate-400">Welcome back,</h1>
+                    <p class="text-base font-bold text-slate-900 dark:text-slate-100 leading-tight">Eco Hero</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button
+                    class="p-2 rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-300 transition-colors">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <button
+                    class="p-2 rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-300 transition-colors">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+            </div>
+        </header>
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto px-4 pb-24">
+            <!-- Page Title & Filter -->
+            <div class="mt-6 mb-6">
+                <h2 class="text-2xl font-extrabold tracking-tight mb-4">Your Impact</h2>
+                <div class="flex p-1 bg-primary/5 dark:bg-primary/10 rounded-xl">
+                    <button
+                        class="flex-1 py-2 text-sm font-bold rounded-lg bg-white dark:bg-primary text-primary dark:text-white shadow-sm">Week</button>
+                    <button class="flex-1 py-2 text-sm font-medium text-slate-500 dark:text-slate-400">Month</button>
+                    <button class="flex-1 py-2 text-sm font-medium text-slate-500 dark:text-slate-400">Year</button>
+                </div>
+            </div>
+            <!-- Circular Progress Chart Card -->
+            <section
+                class="bg-white dark:bg-slate-900 rounded-xl p-8 mb-6 shadow-sm border border-primary/5 flex flex-col items-center justify-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <span class="material-symbols-outlined text-6xl text-primary">eco</span>
+                </div>
+                <div class="relative flex items-center justify-center">
+                    <!-- SVG Progress Circle -->
+                    <svg class="w-48 h-48">
+                        <circle class="text-primary/10 dark:text-primary/5" cx="96" cy="96" fill="transparent" r="80"
+                            stroke="currentColor" stroke-width="12"></circle>
+                        <circle class="text-primary" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor"
+                            stroke-dasharray="502.6" stroke-dashoffset="125.6" stroke-linecap="round" stroke-width="12"
+                            style="transform: rotate(-90deg); transform-origin: 50% 50%;"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                        <span class="text-4xl font-extrabold text-slate-900 dark:text-slate-100">75%</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-primary">Goal Reached</span>
+                    </div>
+                </div>
+                <div class="mt-6 text-center">
+                    <p class="text-slate-500 dark:text-slate-400 text-sm font-medium">You've reached <span
+                            class="text-primary font-bold">15% more</span> than last week.</p>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Keep it up to hit your monthly target!
+                    </p>
+                </div>
+            </section>
+            <!-- Stats Grid -->
+            <section class="grid grid-cols-2 gap-4 mb-6">
+                <!-- Carbon Absorbed -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-primary/5 shadow-sm">
+                    <div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-3">
+                        <span class="material-symbols-outlined">co2</span>
+                    </div>
+                    <p class="text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Carbon
+                        Absorbed</p>
+                    <p class="text-xl font-extrabold mt-1">124.5 <span
+                            class="text-sm font-medium text-slate-500">kg</span>
+                    </p>
+                    <div class="flex items-center gap-1 mt-2 text-xs font-bold text-primary">
+                        <span class="material-symbols-outlined text-sm">trending_up</span>
+                        5.2%
+                    </div>
+                </div>
+                <!-- Impact Score -->
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-primary/5 shadow-sm">
+                    <div
+                        class="size-10 bg-orange-100 dark:bg-orange-900/30 rounded-lg flex items-center justify-center text-orange-600 mb-3">
+                        <span class="material-symbols-outlined">star</span>
+                    </div>
+                    <p class="text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Impact
+                        Score
+                    </p>
+                    <p class="text-xl font-extrabold mt-1">850 <span
+                            class="text-sm font-medium text-slate-500">pts</span>
+                    </p>
+                    <div class="flex items-center gap-1 mt-2 text-xs font-bold text-primary">
+                        <span class="material-symbols-outlined text-sm">trending_up</span>
+                        15%
+                    </div>
+                </div>
+            </section>
+            <!-- Plantation Statistics Card -->
+            <section class="bg-white dark:bg-slate-900 rounded-xl p-5 mb-6 border border-primary/5 shadow-sm">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="font-bold text-lg">Plantation Stats</h3>
+                    <span class="material-symbols-outlined text-primary">forest</span>
+                </div>
+                <div class="space-y-4">
+                    <div
+                        class="flex items-center justify-between p-3 rounded-lg bg-background-light dark:bg-background-dark/50">
+                        <div class="flex items-center gap-3">
+                            <div class="size-8 rounded-full bg-primary flex items-center justify-center text-white">
+                                <span class="material-symbols-outlined text-sm">potted_plant</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Trees Planted</p>
+                                <p class="text-xs text-slate-500">Total lifetime growth</p>
+                            </div>
+                        </div>
+                        <span class="text-lg font-extrabold text-primary">12</span>
+                    </div>
+                    <div
+                        class="flex items-center justify-between p-3 rounded-lg bg-background-light dark:bg-background-dark/50">
+                        <div class="flex items-center gap-3">
+                            <div class="size-8 rounded-full bg-blue-500 flex items-center justify-center text-white">
+                                <span class="material-symbols-outlined text-sm">water_drop</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Active Projects</p>
+                                <p class="text-xs text-slate-500">Global reforestation</p>
+                            </div>
+                        </div>
+                        <span class="text-lg font-extrabold text-blue-500">4</span>
+                    </div>
+                    <div
+                        class="flex items-center justify-between p-3 rounded-lg bg-background-light dark:bg-background-dark/50">
+                        <div class="flex items-center gap-3">
+                            <div class="size-8 rounded-full bg-amber-500 flex items-center justify-center text-white">
+                                <span class="material-symbols-outlined text-sm">psychology</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Survival Rate</p>
+                                <p class="text-xs text-slate-500">Species health monitoring</p>
+                            </div>
+                        </div>
+                        <span class="text-lg font-extrabold text-amber-500">94%</span>
+                    </div>
+                </div>
+                <button
+                    class="w-full mt-4 py-3 bg-primary/10 text-primary font-bold rounded-xl hover:bg-primary/20 transition-colors flex items-center justify-center gap-2">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined text-base">arrow_forward</span>
+                </button>
+            </section>
+            <!-- Community Progress Hint -->
+            <section class="bg-primary text-white rounded-xl p-6 relative overflow-hidden">
+                <div class="relative z-10">
+                    <h3 class="font-bold text-lg mb-1">Global Community</h3>
+                    <p class="text-white/80 text-sm mb-4">Together we've absorbed 4.2 tons of carbon this month.</p>
+                    <div class="flex -space-x-2">
+                        <img alt="User" class="size-8 rounded-full border-2 border-primary"
+                            data-alt="Community member avatar"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJhVRxogHHxzuejUS4RtSQa6ooN2hYJI5I2TVytc70FVbLfn-aM9c6p2rFBiAY3oQ8vo4pfUbxViujuXEuUDt8Q_GlDdD5G5oNTEYx-04b4wZCkQMa_YP1APWxIRkiTQbNNBh2tYBwMnOxCayzPzORfVmClmAJ7C1YbTDmcIn94OOnS54VB7pgH9ZarDLg7_pfsr9Pc2kfz_Fq2GdqUA6oehTTGM-XZ88Qmr2AedGgazsvGY3zRSqIZXA16RAAO-GLLhXawzoIhDu" />
+                        <img alt="User" class="size-8 rounded-full border-2 border-primary"
+                            data-alt="Community member avatar"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4vhg8-buBeWrfa0L6EfwKIM1I_MHSwOASetF5ZPCtBPkew_TJf1fH3p6001I_ohaEdPVRgfAbkp6nqgitSbloXSKPEOmC7y1xt54eB719wMMcYmxLsCnWK8CXwyeEyl7VFrqMrHbCvJEwljBesKZVgcUA3apJawmINfOkGa20SpwjMUHsTW8dEf2RVLnFQvwerUOOdCKhLkfYODXxIUo3lfnwEtLqBpKRn2J9KKhe6wSLMWA8W72dt6K420IH9-qAsOgZioCSExr_" />
+                        <img alt="User" class="size-8 rounded-full border-2 border-primary"
+                            data-alt="Community member avatar"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRGpCDCu2zazcAZOxh32LFomkPjQCSGGjpQiNbxPrckH67o5ANQfV8Qkge0OSEUDvqF_YgGOdmsuDmaLItNmqj2UvxVsRRFBrvEq_eom5d5aItGM17G3XZrMjcy-2MJmLXQaL-3daWRn_nRZMmX4ZMDO_-hTgdD4lCfh196mSZrtQKoikTpDzbAohIEvkIw48jqMiqiDoCNgLXdfuchs0uI5oKBJqcnIIJehda2LtKuzQ117gyy0EIfULcFc6mTBziEdxgUieI7wU-" />
+                        <div
+                            class="size-8 rounded-full bg-white/20 border-2 border-primary flex items-center justify-center text-[10px] font-bold">
+                            +12k</div>
+                    </div>
+                </div>
+                <!-- Abstract Background Shapes -->
+                <div class="absolute -bottom-6 -right-6 size-32 bg-white/10 rounded-full blur-2xl"></div>
+                <div class="absolute -top-10 -left-10 size-40 bg-white/5 rounded-full blur-3xl"></div>
+            </section>
+        </main>
+
+    </div>
+
+
+    <!-- Farming Guide -->
+
+    <div class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col"
+        id="farming-guide">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-4">
+            <div class="flex items-center justify-between mb-4">
+                <button
+                    class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+                    <span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+                </button>
+                <h1 class="text-xl font-bold tracking-tight">Organic Tomatoes</h1>
+                <button
+                    class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+                    <span class="material-symbols-outlined text-slate-900 dark:text-slate-100">more_vert</span>
+                </button>
+            </div>
+            <!-- Progress Bar Section -->
+            <div class="space-y-2">
+                <div class="flex justify-between items-end">
+                    <div>
+                        <p class="text-sm font-medium text-primary uppercase tracking-wider">Growth Progress</p>
+                        <p class="text-2xl font-extrabold">Day 15 <span class="text-sm font-normal text-slate-500">of
+                                60</span></p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-primary">25% Complete</p>
+                    </div>
+                </div>
+                <div class="w-full bg-primary/10 h-3 rounded-full overflow-hidden">
+                    <div class="bg-primary h-full rounded-full" style="width: 25%;"></div>
+                </div>
+            </div>
+        </header>
+        <!-- Main Content: Vertical Timeline -->
+        <main class="flex-1 px-4 py-6 relative">
+            <!-- Timeline Background Line -->
+            <div class="absolute left-8 top-10 bottom-10 w-0.5 timeline-line opacity-30"></div>
+            <div class="space-y-8 relative">
+                <!-- Stage 1: Seed (Completed) -->
+                <div class="flex gap-4">
+                    <div class="relative z-10">
+                        <div
+                            class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ring-4 ring-white dark:ring-background-dark">
+                            <span class="material-symbols-outlined text-white text-sm"
+                                style="font-variation-settings: 'FILL' 1">check</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex-1 bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-primary/20 shadow-sm opacity-75">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-700 dark:text-slate-300">Seed Stage</h3>
+                                <p class="text-xs font-semibold text-primary/60 italic">Completed (Day 1-10)</p>
+                            </div>
+                            <span class="material-symbols-outlined text-primary">potted_plant</span>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Sow seeds 1/4 inch deep in
+                            well-draining starter mix. Maintain consistent moisture and 70°F temperature.</p>
+                    </div>
+                </div>
+                <!-- Stage 2: Growth (Active) -->
+                <div class="flex gap-4">
+                    <div class="relative z-10">
+                        <div
+                            class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ring-4 ring-primary/30 animate-pulse">
+                            <span class="material-symbols-outlined text-white text-sm"
+                                style="font-variation-settings: 'FILL' 1">eco</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex-1 bg-white dark:bg-slate-800 p-4 rounded-xl border-2 border-primary shadow-md active-stage">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="font-bold text-lg">Growth Stage</h3>
+                                <p class="text-xs font-semibold text-primary uppercase">Current Phase (Day 11-30)</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-[10px] font-bold text-slate-400 uppercase">Reminders</span>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input checked="" class="sr-only peer" type="checkbox" />
+                                    <div
+                                        class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-gray-600 peer-checked:bg-primary">
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">Focus on sunlight
+                            exposure (12-16 hours) and thinning seedlings. Transplant to larger pots once the second set
+                            of
+                            true leaves appear.</p>
+                        <div class="bg-primary/5 rounded-lg p-3 border border-primary/10">
+                            <p class="text-xs font-bold text-primary mb-1 flex items-center gap-1">
+                                <span class="material-symbols-outlined text-xs">lightbulb</span> PRO TIP
+                            </p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400">Gently brush the tops of seedlings
+                                with
+                                your hand to encourage stronger, thicker stems.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Stage 3: Fertilizer (Upcoming) -->
+                <div class="flex gap-4">
+                    <div class="relative z-10">
+                        <div
+                            class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center ring-4 ring-white dark:ring-background-dark">
+                            <span class="material-symbols-outlined text-slate-400 text-sm">water_drop</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex-1 bg-white/50 dark:bg-slate-800/30 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-400">Fertilizer Stage</h3>
+                                <p class="text-xs font-semibold text-slate-400 uppercase">Upcoming (Day 31-50)</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-[10px] font-bold text-slate-400 uppercase">Reminders</span>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input class="sr-only peer" type="checkbox" />
+                                    <div
+                                        class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-gray-600 peer-checked:bg-primary">
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 leading-relaxed italic">Unlock detailed nutrient requirements
+                            and
+                            timing intervals once growth phase is complete.</p>
+                    </div>
+                </div>
+                <!-- Stage 4: Harvest (Future) -->
+                <div class="flex gap-4">
+                    <div class="relative z-10">
+                        <div
+                            class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center ring-4 ring-white dark:ring-background-dark">
+                            <span class="material-symbols-outlined text-slate-400 text-sm">shopping_basket</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex-1 bg-white/50 dark:bg-slate-800/30 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-400">Harvest Stage</h3>
+                                <p class="text-xs font-semibold text-slate-400 uppercase">Future (Day 51-60)</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 leading-relaxed italic">Indicators of ripeness and proper
+                            picking
+                            techniques will be revealed here.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+    <script>
+    window.addEventListener("load", function () {
+        setTimeout(function () {
+            const section = document.getElementById("loadingSection");
+
+            // Optional smooth fade
+            section.style.transition = "opacity 0.8s ease";
+            section.style.opacity = "0";
+
+            setTimeout(function () {
+                section.style.display = "none";
+            }, 800);
+
+        }, 3000); // 5 seconds
+    });
+</script>
+</body>
+
+</html>
